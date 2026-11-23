@@ -20,6 +20,7 @@ require_once plugin_dir_path( __FILE__ ) . 'shop.php';
 require_once plugin_dir_path( __FILE__ ) . 'product.php';
 require_once plugin_dir_path( __FILE__ ) . 'buttons.php';
 require_once plugin_dir_path( __FILE__ ) . 'mini-cart.php';
+require_once plugin_dir_path( __FILE__ ) . 'account-cart.php';
 
 /* Hide Hello Elementor's automatic page title on the front page and on any page built with Elementor */
 add_filter( 'hello_elementor_page_title', function ( $show ) {
