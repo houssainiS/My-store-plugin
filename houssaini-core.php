@@ -21,6 +21,7 @@ require_once plugin_dir_path( __FILE__ ) . 'product.php';
 require_once plugin_dir_path( __FILE__ ) . 'buttons.php';
 require_once plugin_dir_path( __FILE__ ) . 'mini-cart.php';
 require_once plugin_dir_path( __FILE__ ) . 'account-cart.php';
+require_once plugin_dir_path( __FILE__ ) . 'contact.php';
 
 /* Hide Hello Elementor's automatic page title on the front page and on any page built with Elementor */
 add_filter( 'hello_elementor_page_title', function ( $show ) {
@@ -61,6 +62,7 @@ function hc_img( $key ) {
 		'wide_bg'    => array( 'under-category-card', 'under-category', 'under_category' ),
 		'shop_bar'   => array( 'shop-bar', 'shop_bar', 'shopbar' ),
 		'product_banner' => array( 'product-banner', 'product_banner', 'productbanner' ),
+		'contact_bg' => array( 'contact-banner', 'contact_banner', 'contact-bg' ),
 	);
 
 	$url = get_transient( 'hc_img_' . $key );
